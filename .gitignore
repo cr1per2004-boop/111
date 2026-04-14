@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+stats.json
+.venv/
+venv/
+build/
+dist/
+*.spec.bak
